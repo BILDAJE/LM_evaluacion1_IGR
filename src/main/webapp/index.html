@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <meta charset="UTF-8">
+ <title>Banco Web</title>
+</head>
+<body>
+
+  <h1>Banco Web</h1>
+  <h2>Saldo actual: <span id="saldo">0.00 €</span></h2>
+
+  <h3>Ingresar dinero</h3>
+  <input type="number" id="ingreso" step="0.01" placeholder="Cantidad a ingresar">
+  <button onclick="ingresar()">Ingresar</button>
+
+  <h3>Retirar dinero</h3>
+  <input type="number" id="retiro" step="0.01" placeholder="Cantidad a retirar">
+  <button onclick="retirar()">Retirar</button>
+
+  <h3>Invertir dinero</h3>
+  <input type="number" id="inversion" step="0.01" placeholder="Cantidad a invertir">
+  <button onclick="invertir()">Invertir</button>
+  <p id="resultadoInversion"></p>
+
+  <h3>Cambiar divisa</h3>
+  <button onclick="cambiarDivisa()">Cambiar € / $</button>
+
+  <script src="java.js"></script>
+</body>
+</html>
